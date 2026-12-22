@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Servo Quadruped 1.0 — Bennett Ross</title>
-<meta name="description" content="Complete redesign for strength, robustness, and ease of use.">
+<title>Servo Quadruped 2.0 — Bennett Ross</title>
+<meta name="description" content="Complete redesign of my servo quadruped for strength, robustness, and ease of use at Wisconsin Robotics outreach events.">
 <link rel="icon" type="image/x-icon" href="assets/br-logo-pixel-art.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -42,6 +42,7 @@
       </div>
     </div>
   </section>
+
   <section class="block tight">
     <div class="wrap" style="max-width: 820px;">
 
@@ -49,72 +50,76 @@
 
         <h2>Overview</h2>
         <p>
-          This was my first attempt at building a simple 8 degree of freedom quadruped. I built this to take to outreach events for my <a href="https://wisconsinrobotics.org/team/outreach" target="_blank" rel="noopener">robotics team</a>, where I let people walk it around using an X-box controller while we talk to them about robotics and our <a href="https://wisconsinrobotics.org/" target="_blank" rel="noopener">Mars rover competition team</a>.
+          The second version of my servo quadruped to take to <a href="https://wisconsinrobotics.org/team/outreach" target="_blank" rel="noopener">Wisconsin Robotics outreach events</a> is here. This design is still run with an Xbox controller that I can pass around at events while showing off this robot, others, and the <a href="https://wisconsinrobotics.org/" target="_blank" rel="noopener">Wisconsin Robotics Mars rover</a>.
         </p>
-
-        <h2>Build</h2>
-        <p>
-          This project is made with: an ESP32, 8 servos, a drone battery, a 5V UBEC (voltage), and jumper wires. I started the project by getting a few servos moving and then threw it all together in a simple CAD model to get an idea of how big this might be.
-        </p>
-
 
         <!-- Image 1 -->
         <figure style="margin: 32px 0; padding: 8px;">
-          <img src="assets/projects/quad-v1-images/quad-0-cad.jpg" alt="Quadruped 1.0" style="width: 100%; height: auto; display: block;">
+          <img src="assets/projects/quad-v1-images/quad-1-0-thumb.jpg" alt="Quadruped 1.0" style="width: 100%; height: auto; display: block;">
         </figure>
 
+        <h2>Build</h2>
         <p>
-          Understanding what makes one robot better than another often requires building a full working prototype. There’s only so much information you can get from CAD and research alone. To speed this build process up, I tried to simplify the model for 3D-printing, programming, inverse kinematics, and assembly from the get go.
+          The main problems with the first version were the wiring and robustness. It sometimes broke when other larger robots ran into it at events, and the wiring was exposed. This design aims to keep the robot walking while covering the wires and making it strong enough to tank impacts with much larger robots.
         </p>
 
         <!-- Image 2 -->
         <figure style="margin: 32px 0; padding: 8px;">
           <span class="corner-tr"></span><span class="corner-bl"></span>
-          <img src="assets/projects/quad-v1-images/quad-1-0-cad.png" alt="Quadruped 1.0" style="width: 100%; height: auto; display: block;">
+          <img src="assets/projects/quad-v2-images/quad-2-0-legs-printing.jpg" alt="Quadruped 2.0" style="width: 100%; height: auto; display: block;">
         </figure>
 
         <p>
-          Once I had an idea, I threw together a full CAD and 3D-printed it out of PLA.
+          To strengthen the legs, I designed stronger prints that are attached on both sides of the servo at joints.
         </p>
 
         <!-- Image 3 -->
         <figure style="margin: 32px 0; padding: 8px;">
           <span class="corner-tr"></span><span class="corner-bl"></span>
-          <img src="assets/projects/quad-v1-images/quad-1-0-wiring.jpg" alt="Quadruped 1.0" style="width: 100%; height: auto; display: block;">
+          <img src="assets/projects/quad-v2-images/leg-strength-test.jpg" alt="Quadruped 2.0" style="width: 100%; height: auto; display: block;">
         </figure>
 
         <p>
-          Without a PCB or even a breadboard, the initial wiring took up much more space than expected. For the first standing prototype, I had to improvise and use a cardboard box to hold everything together.
+          However, some quick tests showed that my first design was not strong enough to lift the entire robot with one leg. To increase the effective force of the motors, I decreased the moment arm and shrunk the leg down as much as I could. After 4 iterations of legs, I finally arrived at something that was robust and strong enough to lift the full robot.
         </p>
 
         <!-- Image 4 -->
         <figure style="margin: 32px 0; padding: 8px;">
           <span class="corner-tr"></span><span class="corner-bl"></span>
-          <img src="assets/projects/quad-v1-images/quad-1-0.jpg" alt="Quadruped 1.0" style="width: 100%; height: auto; display: block;">
+          <img src="assets/projects/quad-v2-images/leg-evolution-bent.jpg" alt="Quadruped 2.0" style="width: 100%; height: auto; display: block;">
         </figure>
-
-        <p>
-          With a bit of programming in Arduino IDE, and some surprisingly simple inverse kinematics, I successfully got my first quadruped to stand!
-        </p>
 
         <!-- Image 5 -->
         <figure style="margin: 32px 0; padding: 8px;">
           <span class="corner-tr"></span><span class="corner-bl"></span>
-          <img src="assets/projects/quad-v1-images/half-assembled-quad-1.1.jpg" alt="Quadruped 1.0" style="width: 100%; height: auto; display: block;">
+          <img src="assets/projects/quad-v2-images/quad-2-0-standing.jpg" alt="Quadruped 2.0" style="width: 100%; height: auto; display: block;">
         </figure>
-
-        <p>
-          After some testing, I decided I definitely needed more space for my wiring and printed out a slightly larger base.
-        </p>
 
         <!-- Image 6 -->
         <figure style="margin: 32px 0; padding: 8px;">
           <span class="corner-tr"></span><span class="corner-bl"></span>
-          <img src="assets/projects/quad-v1-images/quad-1-1.jpg" alt="Quadruped 1.0" style="width: 100%; height: auto; display: block;">
+          <img src="assets/projects/quad-v2-images/quad-2-0.jpg" alt="Quadruped 2.0" style="width: 100%; height: auto; display: block;">
         </figure>
 
         <p>
-          Here’s the final result, which managed to walk and turn all from a few Xbox controller inputs. This project was a hit at multiple outreach events and got a ton of people excited about robotics. I’m definitely going to keep working on it, and hopefully there will be more posts on it here soon!
+          Test videos:
+          <a href="https://photos.google.com/album/AF1QipOC2P0Iy5ACIfEfOOcTr1C19uOvTOgGD_RI5Lae/photo/AF1QipMTKoFJtDhq_UkoXEqleTv4TJtHXL2Kl-BKpgHh" target="_blank" rel="noopener">Video 1</a>,
+          <a href="https://photos.google.com/album/AF1QipOC2P0Iy5ACIfEfOOcTr1C19uOvTOgGD_RI5Lae/photo/AF1QipNFc0cCKeF57Q4cR5r8dX9cnUttQR9f6Uoz6IeI" target="_blank" rel="noopener">Video 2</a>,
+          <a href="https://photos.google.com/album/AF1QipOC2P0Iy5ACIfEfOOcTr1C19uOvTOgGD_RI5Lae/photo/AF1QipO4BbglgkwXLRW9XQ_iYRYhVo95KhRvdLQvGrze" target="_blank" rel="noopener">Video 3</a>.
+        </p>
+
+        <p>
+          With the short legs and everything screwed together, the robot still walks!
+        </p>
+
+        <!-- Image 7 -->
+        <figure style="margin: 32px 0; padding: 8px;">
+          <span class="corner-tr"></span><span class="corner-bl"></span>
+          <img src="assets/projects/quad-v2-images/quad-2-1-thumb.jpg" alt="Quadruped 2.0" style="width: 100%; height: auto; display: block;">
+        </figure>
+
+        <p>
+          Here is the current version of my servo quadruped 2.0. It finally has enough space to fit all of the electronics. This quadruped has continued to be a great part of outreach events and it is now generally robust enough to last the full day if I charge enough batteries. I’m super happy with how it turned out!
         </p>
 
       </article>
