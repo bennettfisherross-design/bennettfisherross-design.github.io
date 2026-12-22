@@ -714,27 +714,26 @@ section.block.tight { padding: 64px 0; }
   :root { --edge: 20px; }
   .main-nav, .nav-social { display: none; }
   .nav-toggle { display: flex; }
+  .site-header.open .wrap {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    height: auto;
+    padding-bottom: 20px;
+  }
   .site-header.open .main-nav {
     display: flex;
-    position: absolute;
-    top: 72px;
-    left: 0;
-    right: 0;
-    background: var(--white);
-    border-bottom: 1px solid var(--gray-200);
+    grid-column: 1 / -1;
+    grid-row: 2;
     flex-direction: column;
     align-items: flex-start;
-    padding: 20px var(--edge) 24px;
+    padding: 20px 0 0;
     gap: 18px;
   }
   .site-header.open .nav-social {
     display: flex;
-    position: absolute;
-    top: 236px;
-    left: 0;
-    right: 0;
-    padding: 0 var(--edge) 20px;
-    background: var(--white);
+    grid-column: 1 / -1;
+    grid-row: 3;
+    margin-top: 18px;
   }
   .hero { padding: 56px 0 56px; }
   .project-grid { grid-template-columns: 1fr; }
