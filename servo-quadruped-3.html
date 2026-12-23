@@ -38,7 +38,7 @@
       <p class="breadcrumb"><a href="index.html">Home</a> / <a href="projects.html">Projects</a> / Servo Quadruped 3.0</p>
       <h1>Servo Quadruped 3.0</h1>
       <div class="hero-img">
-        <img src="assets/projects/quad-v3-images/quad-v3-thumb.jpg" alt="Servo Quadruped 3.0 robot, full build photo">
+        <img src="assets/projects/quad-v3-images/quadruped-3-1-thumb.png" alt="Servo Quadruped 3.0 robot, full build photo">
       </div>
     </div>
   </section>
@@ -54,37 +54,46 @@
 
         <h2>Build</h2>
         <p>
-          This project is made with: an ESP32, 8 servos, a drone battery, a 5V UBEC (voltage), and jumper wires. I started the project by getting a few servos moving and then threw it all together in a simple CAD model to get an idea of how big this might be.
+          Version 2.0 was robust and clean, but also heavy and difficult to maintain. The old legs were difficult to take on and off and sometimes struggled to stand up. Additionally, the old design forced the joint to joint length to be at least 4 cm, limiting applied force on the ground.
         </p>
 
 
         <!-- Image 1 -->
-        <figure style="margin: 32px 0; padding: 8px;">
-          <img src="assets/projects/quad-v1-images/quad-0-cad.jpg" alt="Quadruped 1.0" style="width: 100%; height: auto; display: block;">
-        </figure>
+        <div class="image-pair">
+          <figure>
+            <img src="assets/projects/quad-v3-images/quadruped-3-0-leg-cad.png" alt="Quadruped 3.0">
+          </figure>
+          <figure>
+            <img src="assets/projects/quad-v3-images/quad-v3-legs.jpg" alt="Quadruped 3.0">
+          </figure>
+        </div>
 
         <p>
-          Understanding what makes one robot better than another often requires building a full working prototype. There is only so much information you can get from CAD and research alone. To speed this build process up, I tried to simplify the model for 3D-printing, programming, inverse kinematics, and assembly from the get go.
+          To address these issues, this iteration of the legs is much lighter and has a joint to joint ratio of only 3cm. Attaching or detaching a joint is now much easier because it only requires screwing or unscrewing one screw.
         </p>
 
         <!-- Image 2 -->
         <figure style="margin: 32px 0; padding: 8px;">
           <span class="corner-tr"></span><span class="corner-bl"></span>
-          <img src="assets/projects/quad-v1-images/quad-1-0-cad.png" alt="Quadruped 1.0" style="width: 100%; height: auto; display: block;">
+          <img src="assets/projects/quad-v3-images/quadruped-3-1-body-cad.png" alt="Quadruped 3.0" style="width: 100%; height: auto; display: block;">
         </figure>
 
         <p>
-          Once I had an idea, I threw together a full CAD and 3D-printed it out of PLA.
+          Previous prints had struggled with overhangs, so this version was designed to minimize needed supports while still having wiring and code flashing holes. I also finally added googly eyes to complete the look and add some personality.
         </p>
 
         <!-- Image 3 -->
-        <figure style="margin: 32px 0; padding: 8px;">
-          <span class="corner-tr"></span><span class="corner-bl"></span>
-          <img src="assets/projects/quad-v1-images/quad-1-0-wiring.jpg" alt="Quadruped 1.0" style="width: 100%; height: auto; display: block;">
-        </figure>
+        <div class="image-pair">
+          <figure>
+            <img src="assets/projects/quad-v3-images/quadruped-v3-leveling.jpg" alt="Quadruped 3.0">
+          </figure>
+          <figure>
+            <img src="assets/projects/quad-v3-images/quad-v3-side-level.jpg" alt="Quadruped 3.0">
+          </figure>
+        </div>
 
         <p>
-          Without a PCB or even a breadboard, the initial wiring took up much more space than expected. For the first standing prototype, I had to improvise and use a cardboard box to hold everything together.
+          The new design made assembly quick and painless, although I did have to check the servo positions kept the bot level because they had no built in start position.
         </p>
 
         <!-- Image 4 -->
